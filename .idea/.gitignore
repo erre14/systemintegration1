@@ -8,15 +8,15 @@
 /dataSources.local.xml
 # Editor-based HTTP Client requests
 /httpRequests/
-    # Python
-    __pycache__/
-    *.pyc
-    *.pyo
-    *.pyd
-    .Python
-    venv/
-    env/
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv/
+env/
 
-    # My Project specific
-    warehouse.db
-    .env
+# My Project specific
+warehouse.db
+.env
